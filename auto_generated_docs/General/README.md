@@ -1,8 +1,8 @@
 # General Documentation
 
-**Generated:** 2026-12-11 22:51:22 UTC
+**Generated:** 2026-12-12 12:06:35 UTC
 
-**Total Files:** 170
+**Total Files:** 171
 
 ## Files
 
@@ -30,6 +30,7 @@
 - [./projects/cli-tool-20260928-175034/main.py](#--projects-cli-tool-20260928-175034-main-py)
 - [./projects/cli-tool-20260812-104818/main.py](#--projects-cli-tool-20260812-104818-main-py)
 - [./projects/cli-tool-20260720-120707/main.py](#--projects-cli-tool-20260720-120707-main-py)
+- [./projects/cli-tool-20261212-025558/main.py](#--projects-cli-tool-20261212-025558-main-py)
 - [./projects/cli-tool-20260908-135644/main.py](#--projects-cli-tool-20260908-135644-main-py)
 - [./projects/cli-tool-20260727-124702/main.py](#--projects-cli-tool-20260727-124702-main-py)
 - [./projects/cli-tool-20261108-162422/main.py](#--projects-cli-tool-20261108-162422-main-py)
@@ -824,6 +825,34 @@ import argparse
 ---
 
 ### ./projects/cli-tool-20260720-120707/main.py
+
+**Lines of Code:** 13
+
+**Module Description:**
+```
+import argparse
+
+def main():
+    parser = argparse.ArgumentParser(description='CLI Tool')
+    parser.add_argument('--name', default='World', help='Name to greet')
+    args = parser.parse_args()
+    print(f"Hello, {args.name}!")
+
+if __name__ == '__main__':
+    main()
+```
+
+**Key Imports:**
+```python
+import argparse
+```
+
+**Functions (1):**
+- **main()**: No documentation
+
+---
+
+### ./projects/cli-tool-20261212-025558/main.py
 
 **Lines of Code:** 13
 
