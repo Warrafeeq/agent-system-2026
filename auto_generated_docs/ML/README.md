@@ -1,74 +1,126 @@
 # ML Documentation
 
-**Generated:** 2026-12-26 16:00:18 UTC
+**Generated:** 2026-12-26 20:02:19 UTC
 
 **Total Files:** 5
 
 ## Files
 
-- [./scripts/agent_learning.py](#--scripts-agent_learning-py)
-- [./scripts/compliance_security.py](#--scripts-compliance_security-py)
-- [./scripts/generate_auto_docs.py](#--scripts-generate_auto_docs-py)
-- [./scripts/multicloud_orchestrator.py](#--scripts-multicloud_orchestrator-py)
 - [./scripts/agent_orchestrator.py](#--scripts-agent_orchestrator-py)
+- [./scripts/generate_auto_docs.py](#--scripts-generate_auto_docs-py)
+- [./scripts/compliance_security.py](#--scripts-compliance_security-py)
+- [./scripts/agent_learning.py](#--scripts-agent_learning-py)
+- [./scripts/multicloud_orchestrator.py](#--scripts-multicloud_orchestrator-py)
 
 ## Detailed Documentation
 
-### ./scripts/agent_learning.py
+### ./scripts/agent_orchestrator.py
 
-**Lines of Code:** 287
+**Lines of Code:** 243
 
 **Module Description:**
 ```
-Agent Learning Engine - Continuous improvement and pattern learning
+Core Agent Orchestrator - Multi-repo management and autonomous task coordination
 ```
 
 **Key Imports:**
 ```python
+import os
 import json
+import time
 from datetime import datetime, timedelta
-from typing import Dict, List
-from collections import defaultdict
+from typing import Dict, List, Optional
 ```
 
 **Classes (3):**
-- **AgentLearning**: No documentation
-- **ProactiveImprovementEngine**: No documentation
-- **ContinuousInnovation**: No documentation
+- **AgentTask**: No documentation
+- **RepositoryProfile**: No documentation
+- **AgentOrchestrator**: No documentation
 
 **Functions (12):**
 - **__init__()**: No documentation
-- **record_task_execution()**: execution_record = {
-            'timestamp': datetime.now().isoformat(),
-            'task': task_n
-- **extract_patterns()**: if result.get('success'):
-            pattern = {
-                'task_type': task_type,
-          
-- **analyze_effectiveness()**: effectiveness = {}
+- **load_state()**: if os.path.exists(self.state_file):
+            try:
+                with open(self.state_file, 'r')
+- **save_state()**: state = {
+            'learning_memory': self.learning_memory,
+            'timestamp': datetime.now
+- **discover_repos()**: url = f'{GITHUB_API}/orgs/{org}/repos'
+        params = {'per_page': 100, 'type': 'all'}
         
-        for task_type, patterns in self.pattern_library.items():
-       
-- **get_recommended_approach()**: if task_type not in self.pattern_library or not self.pattern_library[task_type]:
-            return 
-- **adapt_strategy()**: adaptation = {
-            'original_approach': current_approach,
-            'failure_reason': fail
-- **__init__()**: No documentation
-- **detect_issues_before_failure()**: issues = []
-        
-        # High memory usage detection
-        issues.append({
-            'type
-- **suggest_architecture_improvements()**: suggestions = []
-        
-        if repo_analysis.get('module_coupling_high'):
-            suggesti
-- **generate_optimization_roadmap()**: roadmap = {
-            'quarter': 'Q1-2026',
-            'initiatives': [
-                {
-       
+  
+- **build_dependency_graph()**: for repo in repos:
+            self.multi_repo_graph[repo['name']] = {
+                'url': repo['
+- **extract_dependencies()**: # Placeholder - would parse package.json, requirements.txt, go.mod, etc.
+        return []
+
+    def 
+- **create_long_running_task()**: task_id = hashlib.md5(f"{name}{datetime.now().isoformat()}".encode()).hexdigest()[:8]
+        task =
+- **execute_task_with_checkpoints()**: try:
+            task.status = 'running'
+            task.updated_at = datetime.now().isoformat()
+  
+- **execute_checkpoint()**: return {'checkpoint': checkpoint, 'timestamp': datetime.now().isoformat()}
+
+    def analyze_repo_dee
+- **analyze_repo_deeply()**: profile = RepositoryProfile(
+            name=repo_name,
+            url='',
+            language=''
+
+---
+
+### ./scripts/generate_auto_docs.py
+
+**Lines of Code:** 215
+
+**Module Description:**
+```
+Auto-generate documentation for Python code organized by category
+```
+
+**Key Imports:**
+```python
+import os
+import json
+from pathlib import Path
+from datetime import datetime
+```
+
+**Functions (7):**
+- **categorize_file()**: filename = filepath.lower()
+    content_lower = content.lower()
+    
+    for category, keywords in C
+- **extract_docstring()**: lines = content.split('\n')
+    in_docstring = False
+    docstring = []
+    
+    for line in lines:
+- **extract_functions()**: functions = []
+    lines = content.split('\n')
+    
+    for i, line in enumerate(lines):
+        if 
+- **extract_classes()**: classes = []
+    lines = content.split('\n')
+    
+    for i, line in enumerate(lines):
+        if li
+- **generate_file_documentation()**: try:
+        # Extract components
+        docstring = extract_docstring(content)
+        functions =
+- **scan_python_files()**: py_files = {}
+    
+    for root, dirs, files in os.walk(root_dir):
+        # Skip hidden and virtual
+- **generate_markdown_docs()**: # Categorize files
+    categorized = {}
+    for filepath, content in py_files.items():
+        categ
 
 ---
 
@@ -134,55 +186,61 @@ import hashlib
 
 ---
 
-### ./scripts/generate_auto_docs.py
+### ./scripts/agent_learning.py
 
-**Lines of Code:** 215
+**Lines of Code:** 287
 
 **Module Description:**
 ```
-Auto-generate documentation for Python code organized by category
+Agent Learning Engine - Continuous improvement and pattern learning
 ```
 
 **Key Imports:**
 ```python
-import os
 import json
-from pathlib import Path
-from datetime import datetime
+from datetime import datetime, timedelta
+from typing import Dict, List
+from collections import defaultdict
 ```
 
-**Functions (7):**
-- **categorize_file()**: filename = filepath.lower()
-    content_lower = content.lower()
-    
-    for category, keywords in C
-- **extract_docstring()**: lines = content.split('\n')
-    in_docstring = False
-    docstring = []
-    
-    for line in lines:
-- **extract_functions()**: functions = []
-    lines = content.split('\n')
-    
-    for i, line in enumerate(lines):
-        if 
-- **extract_classes()**: classes = []
-    lines = content.split('\n')
-    
-    for i, line in enumerate(lines):
-        if li
-- **generate_file_documentation()**: try:
-        # Extract components
-        docstring = extract_docstring(content)
-        functions =
-- **scan_python_files()**: py_files = {}
-    
-    for root, dirs, files in os.walk(root_dir):
-        # Skip hidden and virtual
-- **generate_markdown_docs()**: # Categorize files
-    categorized = {}
-    for filepath, content in py_files.items():
-        categ
+**Classes (3):**
+- **AgentLearning**: No documentation
+- **ProactiveImprovementEngine**: No documentation
+- **ContinuousInnovation**: No documentation
+
+**Functions (12):**
+- **__init__()**: No documentation
+- **record_task_execution()**: execution_record = {
+            'timestamp': datetime.now().isoformat(),
+            'task': task_n
+- **extract_patterns()**: if result.get('success'):
+            pattern = {
+                'task_type': task_type,
+          
+- **analyze_effectiveness()**: effectiveness = {}
+        
+        for task_type, patterns in self.pattern_library.items():
+       
+- **get_recommended_approach()**: if task_type not in self.pattern_library or not self.pattern_library[task_type]:
+            return 
+- **adapt_strategy()**: adaptation = {
+            'original_approach': current_approach,
+            'failure_reason': fail
+- **__init__()**: No documentation
+- **detect_issues_before_failure()**: issues = []
+        
+        # High memory usage detection
+        issues.append({
+            'type
+- **suggest_architecture_improvements()**: suggestions = []
+        
+        if repo_analysis.get('module_coupling_high'):
+            suggesti
+- **generate_optimization_roadmap()**: roadmap = {
+            'quarter': 'Q1-2026',
+            'initiatives': [
+                {
+       
 
 ---
 
@@ -241,64 +299,6 @@ from datetime import datetime
             ResourceOptimization(
                 resource_id='i-1234567890abcdef0
 - **generate_terraform_multicloud()**: No documentation
-
----
-
-### ./scripts/agent_orchestrator.py
-
-**Lines of Code:** 243
-
-**Module Description:**
-```
-Core Agent Orchestrator - Multi-repo management and autonomous task coordination
-```
-
-**Key Imports:**
-```python
-import os
-import json
-import time
-from datetime import datetime, timedelta
-from typing import Dict, List, Optional
-```
-
-**Classes (3):**
-- **AgentTask**: No documentation
-- **RepositoryProfile**: No documentation
-- **AgentOrchestrator**: No documentation
-
-**Functions (12):**
-- **__init__()**: No documentation
-- **load_state()**: if os.path.exists(self.state_file):
-            try:
-                with open(self.state_file, 'r')
-- **save_state()**: state = {
-            'learning_memory': self.learning_memory,
-            'timestamp': datetime.now
-- **discover_repos()**: url = f'{GITHUB_API}/orgs/{org}/repos'
-        params = {'per_page': 100, 'type': 'all'}
-        
-  
-- **build_dependency_graph()**: for repo in repos:
-            self.multi_repo_graph[repo['name']] = {
-                'url': repo['
-- **extract_dependencies()**: # Placeholder - would parse package.json, requirements.txt, go.mod, etc.
-        return []
-
-    def 
-- **create_long_running_task()**: task_id = hashlib.md5(f"{name}{datetime.now().isoformat()}".encode()).hexdigest()[:8]
-        task =
-- **execute_task_with_checkpoints()**: try:
-            task.status = 'running'
-            task.updated_at = datetime.now().isoformat()
-  
-- **execute_checkpoint()**: return {'checkpoint': checkpoint, 'timestamp': datetime.now().isoformat()}
-
-    def analyze_repo_dee
-- **analyze_repo_deeply()**: profile = RepositoryProfile(
-            name=repo_name,
-            url='',
-            language=''
 
 ---
 
